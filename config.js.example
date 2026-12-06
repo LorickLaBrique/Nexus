@@ -1,0 +1,9 @@
+module.exports = {
+    token: "",
+    clientId: "",
+    clientSecret: "",
+    databaseHost: "",
+    databaseUser: "",
+    databasePassword: "",
+    databaseDB: ""
+};
